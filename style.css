@@ -1,0 +1,393 @@
+
+/* General Style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf6f0;
+    color: #49372b;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #fffaf3;
+}
+
+.logo {
+    color: #79543a;
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #49372b;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #b78352;
+}
+
+/* Home Section */
+.hero {
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(
+        rgba(45, 30, 20, 0.55),
+        rgba(45, 30, 20, 0.55)
+    ),
+    url("hero.png") center/cover;
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: #b78352;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #79543a;
+}
+
+/* Welcome Section */
+.welcome {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.welcome p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+/* Favorites Section */
+.favorites {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 30%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin: 15px 0 10px;
+}
+
+/* Opening Hours */
+.hours {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+table {
+    margin: 25px auto;
+    border-collapse: collapse;
+    width: 80%;
+    max-width: 600px;
+}
+
+th, td {
+    border: 1px solid #c9ad91;
+    padding: 15px;
+}
+
+th {
+    background-color: #79543a;
+    color: white;
+}
+
+/* Features */
+.features {
+    padding: 40px;
+    text-align: center;
+}
+
+.features ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+    margin-top: 15px;
+}
+
+/* Visit Section */
+.visit {
+    text-align: center;
+    padding: 40px;
+    background-color: #eee2d3;
+    line-height: 2.5;
+}
+
+.visit a {
+    color: #79543a;
+}
+
+/* Footer */
+footer {
+    background-color: #49372b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+    }
+}
+
+
+/* Menu Page */
+
+.menu-hero {
+    background-color: #79543a;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.menu-hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.menu-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.menu-section h2 {
+    color: #79543a;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.menu-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu-card {
+    background-color: white;
+    width: 30%;
+    min-width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.menu-card h3 {
+    margin: 15px 0 10px;
+    color: #49372b;
+}
+
+.menu-card p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.menu-card span {
+    color: #a36c3f;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Menu Mobile Design */
+
+@media (max-width: 768px) {
+    .menu-card {
+        width: 100%;
+    }
+
+    .menu-hero h2 {
+        font-size: 30px;
+    }
+}
+
+
+/* Contact Page */
+
+.contact-hero {
+    background-color: #79543a;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.contact-hero h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contact-container {
+    display: flex;
+    gap: 40px;
+    padding: 60px 8%;
+    align-items: flex-start;
+}
+
+.contact-info {
+    flex: 1;
+    line-height: 2.2;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #79543a;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #c9ad91;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #b78352;
+}
+
+.contact-form button {
+    background-color: #79543a;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.contact-form button:hover {
+    background-color: #b78352;
+}
+
+/* Contact Mobile Design */
+
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-hero h2 {
+        font-size: 30px;
+    }
+}
