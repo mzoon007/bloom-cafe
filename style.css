@@ -12,6 +12,11 @@ body {
     color: #49372b;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 /* Navigation Bar */
 .navbar {
     display: flex;
@@ -54,7 +59,7 @@ body {
         rgba(45, 30, 20, 0.55),
         rgba(45, 30, 20, 0.55)
     ),
-    url("hero.png") center/cover;
+    url("assets/images/hero.png") center/cover;
     color: white;
 }
 
@@ -390,4 +395,12 @@ footer {
     .contact-hero h2 {
         font-size: 30px;
     }
+}
+
+
+
+/* Keyboard-accessible focus indication */
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #b78352;
+    outline-offset: 3px;
 }
